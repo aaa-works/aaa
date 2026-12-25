@@ -552,3 +552,15 @@ footer a:hover {
     border-top: 1px solid #3a434d;
     font-size: .9rem
 }
+
+[dir="rtl"] body {
+    font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Flip directional icons/arrows if needed */
+[dir="rtl"] .flip-rtl {
+    transform: scaleX(-1);
+}
+[dir="rtl"] body {
+  font-family: 'Cairo', 'Tajawal', 'Plus Jakarta Sans', sans-serif;
+}
